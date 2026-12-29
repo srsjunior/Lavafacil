@@ -1,0 +1,30 @@
+:root{--azul:#0057e0;--tinta:#08163a;--claro:#eef4ff;--linha:#d9e3f5}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;color:var(--tinta);background:#fbfcff}
+header,main{max-width:860px;margin:auto;padding:16px}header{display:flex;justify-content:space-between;align-items:center}
+.marca{font-size:1.6rem;font-weight:800;line-height:1;text-transform:uppercase}.marca b{display:block;color:var(--azul)}
+a{color:var(--azul)}section,.card{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:16px;margin-bottom:14px}
+h2{margin:0 0 10px;font-size:1.15rem}.card{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+button{font:inherit;font-weight:600;border:1px solid var(--azul);background:#fff;color:var(--azul);border-radius:8px;padding:8px 14px;cursor:pointer}
+button.p,button.sel{background:var(--azul);color:#fff}.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:8px}
+.campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}label{display:block;font-size:.9rem}
+input,select{font:inherit;width:100%;padding:9px;border:1px solid var(--linha);border-radius:8px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.num{font-size:1.7rem;font-weight:800;color:var(--azul)}
+.oc{background:var(--claro);border-radius:8px;padding:6px;text-align:center}.livre{border:1px solid var(--linha);border-radius:8px;padding:6px;text-align:center}
+#msg{position:sticky;top:0;color:#a40000;background:#fff;font-weight:600}dialog{border:1px solid var(--linha);border-radius:12px;width:min(420px,92vw)}
+[hidden]{display:none!important}
+header{justify-content:flex-start;gap:14px;background:#fff}.logo{display:flex;gap:10px;align-items:center;font-size:2.4rem}
+.hero{background:linear-gradient(90deg,#f1f6ff 58%,#f1f6ff00 85%),url(carro.jpg) right/auto 100% no-repeat,#f1f6ff;padding:24px;border-radius:12px;margin-bottom:18px}
+.hero h1{margin:0;font-size:clamp(1.5rem,5vw,2.2rem)}.selos{font-size:.85rem}
+.card{flex-wrap:nowrap}.info{flex:1}h3{margin:0}.icone{font-size:2rem;background:var(--claro);border-radius:50%;width:64px;height:64px;flex:none;display:grid;place-items:center}
+.preco{display:flex;flex-direction:column;align-items:flex-end;gap:8px;white-space:nowrap}
+.faixa{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;background:var(--claro);border-radius:10px;padding:14px;font-size:.9rem}
+.contato{display:flex;flex-wrap:wrap;justify-content:space-between}.t{color:var(--azul)}.largo{width:100%;padding:14px}
+#passos{display:flex;list-style:none;padding:0;counter-reset:p;text-align:center;font-size:.85rem}
+#passos li{flex:1;counter-increment:p;border-top:3px solid var(--linha);padding-top:22px;position:relative}
+#passos li:before{content:counter(p);position:absolute;top:-17px;left:calc(50% - 16px);width:32px;height:32px;line-height:32px;border-radius:50%;background:var(--linha)}
+#passos li.atual,#passos li.feito{border-color:var(--azul);color:var(--azul)}#passos .atual:before,#passos .feito:before{background:var(--azul);color:#fff}#passos .feito:before{content:"✓"}
+.grade button small{display:block;font-weight:400}button:disabled{border-color:var(--linha);color:#8a93a8;background:#f3f5f9;cursor:default}
+.linha{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--linha);text-align:right}
+footer{text-align:center;font-size:.85rem;padding:16px}
+@media(max-width:520px){.card{gap:8px;padding:12px}.icone{width:44px;height:44px;font-size:1.3rem}.preco button{padding:6px 10px}}
+@media(max-width:520px){.hero{background:linear-gradient(90deg,#f1f6fff5 65%,#f1f6ff66),url(carro.jpg) right/auto 100% no-repeat,#f1f6ff}}

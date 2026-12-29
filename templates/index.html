@@ -1,0 +1,28 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agendar lavagem | Lava Car do João</title><link rel="stylesheet" href="/static/style.css">
+<header><button type="button" id="voltar" hidden>‹ Voltar</button><div class="logo">🚘<div class="marca">Lava Car <b>do João</b></div></div></header>
+<main><div id="msg" role="alert"></div>
+<ol id="passos" hidden><li>Serviço</li><li>Dados do agendamento</li><li>Confirmação</li></ol>
+<div id="inicio">
+<div class="hero"><p>Seja bem-vindo(a) ao</p><h1>LAVA CAR DO JOÃO</h1><p>Seu carro limpo com cuidado<br>e qualidade que você merece.</p><p class="selos">🛡️ Qualidade garantida &nbsp; ⭐ Clientes satisfeitos</p></div>
+<h2>✨ Nossos serviços</h2><p>Escolha o serviço ideal para o seu carro</p><div id="lista"></div>
+<div class="faixa"><span>🛡️ Produtos de qualidade</span><span>🕒 Pontualidade garantida</span><span>👍 Atendimento especializado</span></div>
+<section class="contato"><p>📍 Rua Exemplo, 123, Centro<br>São Paulo, SP</p><p>🕒 Segunda a sábado<br><b>08:00 às 18:00</b></p><p>💬 Fale conosco<br><b>(11) 99999-9999</b></p></section></div>
+<form id="f" hidden>
+<h2>Dados do agendamento</h2><p>Preencha suas informações para continuarmos.</p>
+<section><h2 class="t">Serviço selecionado</h2><div id="escolhido"></div></section>
+<section><h2 class="t">Seus dados</h2><div class="campos">
+<label>Nome completo<input name="nome" required maxlength="120"></label>
+<label>WhatsApp com DDD<input name="telefone" type="tel" required></label>
+<label>E-mail<input name="email" type="email" required></label></div></section>
+<section><h2 class="t">Veículo</h2><div class="campos">
+<label>Placa<input name="placa" required maxlength="8"></label><label>Marca<input name="marca" required></label>
+<label>Modelo<input name="modelo" required></label><label>Ano<input name="ano" type="number" required min="1900"></label></div></section>
+<section><h2 class="t">Data</h2><input name="data" type="date" required></section>
+<section><h2 class="t">Horários disponíveis</h2><p id="aviso"></p><div id="horas" class="grade"></div></section>
+<button class="p largo">Continuar para confirmação</button></form>
+<div id="revisao" hidden><h2>Confirme seu agendamento</h2><p>Revise as informações antes de confirmar.</p>
+<section id="resumo"></section><p class="faixa">🛡️ Chegue com 10 minutos de antecedência.</p><button id="confirmar" class="p largo">Confirmar agendamento</button></div>
+<section id="ok" hidden></section>
+<footer>🔒 Seus dados são usados só para o agendamento. Powered by <b>LavaFácil</b></footer></main>
+<script src="/static/comum.js"></script><script src="/static/cliente.js"></script></html>

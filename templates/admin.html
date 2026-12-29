@@ -1,0 +1,10 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel | LavaFácil</title><link rel="stylesheet" href="/static/style.css">
+<header><div class="marca">Lava<b>Fácil</b></div><a href="/">Página do cliente</a></header>
+<main><div id="msg" role="alert"></div>
+<form id="login"><label>Senha do painel<input type="password" name="senha" required></label><button class="p">Entrar</button></form>
+<div id="app" hidden><nav><button data-t="resumo">Visão geral</button><button data-t="agenda">Agendamentos</button><button data-t="servicos">Serviços</button><button data-t="clientes">Clientes</button><button id="sair">Sair</button></nav>
+<div id="filtros" class="campos"><label>Data<input type="date" id="data"></label><label id="lst">Status<select id="status"><option value="">Todos<option>agendado<option>confirmado<option>em_andamento<option>concluido<option>cancelado</select></label></div>
+<div id="tela"></div></div></main>
+<dialog id="dlg"><form method="dialog"></form></dialog>
+<script src="/static/comum.js"></script><script src="/static/admin.js"></script></html>
